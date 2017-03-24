@@ -239,5 +239,5 @@ void loop()
 
 ```
 
-## Screenshots
+## Arduino Serial Monitor Screenshots
 
