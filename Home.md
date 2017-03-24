@@ -7,12 +7,12 @@ This is an example tutorial of point-to-point wireless communication between 2 A
 3. [RadioHead Library Installation](#radiohead-library-installation)
 4. [Uploading the Sketches](#uploading-the-sketches)
 5. [Arduino Sketches Overview](#arduino-sketches-overview)
-6. [Screenshots](#screenshots)
+6. [Arduino Serial Monitor Screenshots](#arduino-serial-monitor-screenshots)
 
 ## Basic Requirements
 1. 2 RFM LoRa Shields
 2. 2 Arduino-compatible boards
-3. USB cable and other accessories to upload Arduino program
+3. USB cable/accessories to upload Arduino program
 4. Arduino IDE software
 
 ## Basic Hardware Setup
