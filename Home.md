@@ -42,4 +42,4 @@ Refer [here](https://github.com/CytronTechnologies/RFM-LoRa-Shield-Examples/wiki
 
 
 ## Arduino Serial Monitor Screenshots
-<p><b>Arduino LoRa Server</b></p>![](https://raw.githubusercontent.com/CytronTechnologies/RFM-LoRa-Shield-Examples/master/img/lorarx.png) <p><b>Arduino LoRa Client</b></p> ![](https://raw.githubusercontent.com/CytronTechnologies/RFM-LoRa-Shield-Examples/master/img/loratx.png)
+<p><b>Arduino LoRa Server</b></p> ![](https://raw.githubusercontent.com/CytronTechnologies/RFM-LoRa-Shield-Examples/master/img/lorarx.png) <p><b>Arduino LoRa Client</b></p> ![](https://raw.githubusercontent.com/CytronTechnologies/RFM-LoRa-Shield-Examples/master/img/loratx.png)
