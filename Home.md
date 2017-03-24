@@ -29,15 +29,11 @@ This is an example tutorial of point-to-point wireless communication between 2 A
 
 ## Uploading the Sketches
 
-Download the sketches as zip files **OR** git clone this repo from [here](https://github.com/CytronTechnologies/RFM-LoRa-Shield-Examples).
-
-### Client ###
-1. Grab one set of RFM LoRa Shield + Arduino that you have setup just now. We call it as **Arduino LoRa Client**.
-2. Open and upload ``rf95_client.ino`` sketch to **Arduino LoRa Client**.
-
-### Server ###
-1. Grab another set of RFM LoRa Shield + Arduino that you have setup just now. We call it as **Arduino LoRa Server**.
-2. Open and upload ``rf95_server.ino`` sketch to **Arduino LoRa Server**.
+1. Download the sketches as zip files **OR** git clone this repo from [here](https://github.com/CytronTechnologies/RFM-LoRa-Shield-Examples).
+2. Grab one set of RFM LoRa Shield + Arduino that you have setup just now. We call it as **Arduino LoRa Client**.
+3. Open and upload ``rf95_client.ino`` sketch to **Arduino LoRa Client**.
+4. Grab another set of RFM LoRa Shield + Arduino that you have setup just now. We call it as **Arduino LoRa Server**.
+5. Open and upload ``rf95_server.ino`` sketch to **Arduino LoRa Server**.
 
 
 ## Arduino Sketches Overview
