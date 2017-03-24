@@ -75,7 +75,7 @@ void loop()
   radiopacket += node_id;
   
   Serial.print("Sending "); Serial.println(radiopacket); delay(10);
-  rf95.send((uint8_t*)radiopacket.c_str(), radiopacket.length());
+  rf95.send((uint8_t*)radiopacket.c_str(), radiopacket.length()+1);
  
   Serial.println("Waiting for packet to complete..."); delay(10);
   rf95.waitPacketSent();
