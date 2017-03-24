@@ -1,4 +1,4 @@
-# RFM-LoRa-Shield-Examples
+# Point-to-point Communication of Arduinos with RFM LoRa Shield 
 This is an example tutorial of point-to-point wireless communication between 2 Arduinos using RFM LoRa Shields.
 
 ## Overview
@@ -18,9 +18,10 @@ This is an example tutorial of point-to-point wireless communication between 2 A
 
 
 ## Basic Hardware Setup
-1. Stack RFM LoRa Shield onto Arduino compatible board with antenna installed as shown in picture below. In this case we are using CT-UNO. <p><b>CT-UNO with LoRa Shield on top</b></p>
-![](https://raw.githubusercontent.com/CytronTechnologies/Hackathon-Penang-2016/master/img/IMG-20161111-WA0001.jpg) <p><b>CT-UNO + LoRa Shield with antenna installed</b></p> ![](https://raw.githubusercontent.com/CytronTechnologies/Hackathon-Penang-2016/master/img/Lora%20Full.png)
+1. Stack RFM LoRa Shield onto Arduino compatible board with antenna installed as shown in picture below. In this case we are using CT-UNO.
 2. Prepare **2** sets for this.
+<p><b>CT-UNO with LoRa Shield on top</b></p>
+![](https://raw.githubusercontent.com/CytronTechnologies/Hackathon-Penang-2016/master/img/IMG-20161111-WA0001.jpg) <p><b>CT-UNO + LoRa Shield with antenna installed</b></p> ![](https://raw.githubusercontent.com/CytronTechnologies/Hackathon-Penang-2016/master/img/Lora%20Full.png)
 
 ## RadioHead Library Installation
 1. Download the zip file from [here](https://github.com/CytronTechnologies/RadioHead).
