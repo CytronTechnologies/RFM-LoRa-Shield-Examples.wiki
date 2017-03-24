@@ -30,7 +30,7 @@ Download the sketches as zip files **OR** git clone this repo from [here](https:
 
 ## Arduino Sketches Overview
 
-### Client ###
+### rf95_client.ino ###
 ```
 // LoRa 9x_TX
 // -*- mode: C++ -*-
@@ -139,7 +139,7 @@ void loop()
 
 ```
 
-### Server ###
+### rf95_server.ino ###
 ```
 // Arduino9x_RX
 // -*- mode: C++ -*-
