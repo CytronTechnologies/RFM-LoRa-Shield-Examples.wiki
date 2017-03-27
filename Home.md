@@ -22,7 +22,7 @@ This is an example tutorial of point-to-point wireless communication between 2 A
 2. Prepare **2** sets for this.
 
 ## Pictures
-**CT-UNO with LoRa Shield on top** ![](https://cytrontechnologies.github.io/RFM-LoRa-Shield-Examples/img/RFM_LORA_SHIELD_with_CT_UNO.png)
+<p>**CT-UNO with LoRa Shield on top**</p>![](https://cytrontechnologies.github.io/RFM-LoRa-Shield-Examples/img/RFM_LORA_SHIELD_with_CT_UNO.png)
 
 **CT-UNO with LoRa Shield with antenna installed** ![](https://cytrontechnologies.github.io/RFM-LoRa-Shield-Examples/img/Full_LoRa_Set.png)
 
