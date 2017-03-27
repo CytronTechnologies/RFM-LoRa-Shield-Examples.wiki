@@ -22,8 +22,9 @@ This is an example tutorial of point-to-point wireless communication between 2 A
 2. Prepare **2** sets for this.
 
 ## Pictures
-<p>**CT-UNO with LoRa Shield on top**</p>![](img/RFM_LORA_SHIELD_with_CT_UNO.png)
-<p>**CT-UNO with LoRa Shield on top**</p>![](img/Full_LoRa_Set.png)
+**CT-UNO with LoRa Shield on top** ![](https://cytrontechnologies.github.io/RFM-LoRa-Shield-Examples/img/RFM_LORA_SHIELD_with_CT_UNO.png)
+
+**CT-UNO with LoRa Shield with antenna installed** ![](https://cytrontechnologies.github.io/RFM-LoRa-Shield-Examples/img/Full_LoRa_Set.png)
 
 ## Library Installation
 1. Download the zip file from [here](https://github.com/CytronTechnologies/RadioHead).
@@ -46,6 +47,6 @@ This is an example tutorial of point-to-point wireless communication between 2 A
 
 ## Screenshots
 * <p><b>Arduino LoRa Server</b></p>
-![](img/lorarx.png)
+![](https://cytrontechnologies.github.io/RFM-LoRa-Shield-Examples/img/lorarx.png)
 * <p><b>Arduino LoRa Client</b></p>
-![](img/loratx.png)
+![](https://cytrontechnologies.github.io/RFM-LoRa-Shield-Examples/img/loratx.png)
