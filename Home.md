@@ -1,32 +1,36 @@
-# Point-to-point Communication of Arduinos with RFM LoRa Shield 
-This is an example tutorial of point-to-point wireless communication between 2 Arduinos using RFM LoRa Shields.
+# Getting Started
+This is an example tutorial of point-to-point wireless communication between 2 Arduinos using Cytron RFM LoRa Shields.
 
 ## Overview
 1. [Basic Requirements](#basic-requirements)
-2. [Basic Hardware Setup](#basic-hardware-setup)
-3. [RadioHead Library Installation](#radiohead-library-installation)
-4. [Uploading the Sketches](#uploading-the-sketches)
-5. [Arduino Sketches Overview](https://github.com/CytronTechnologies/RFM-LoRa-Shield-Examples/wiki/Arduino-Sketches-Overview)
-6. [Arduino Serial Monitor Screenshots](#arduino-serial-monitor-screenshots)
+2. [Hardware Setup](#hardware-setup)
+3. [Library Installation](#library-installation)
+4. [Uploading Sketches](#uploading-sketches)
+5. [Arduino Sketches Overview](Arduino-Sketches-Overview)
+6. [Screenshots](#screenshots)
 
 
 ## Basic Requirements
-1. 2 RFM LoRa Shields
+1. 2 [Cytron RFM LoRa Shields](http://www.cytron.com.my/p-shield-lora-rfm)
 2. 2 Arduino-compatible boards
 3. USB cable/accessories to upload Arduino program
-4. Arduino IDE software
+4. [Arduino IDE software](https://www.arduino.cc/en/Main/Software)
 
 
-## Basic Hardware Setup
-1. Stack RFM LoRa Shield onto Arduino compatible board with antenna installed as shown in picture below. In this case we are using CT-UNO.
-2. Prepare **2** sets for this. <p>**CT-UNO with LoRa Shield on top**</p><p>**CT-UNO + LoRa Shield with antenna installed**</p>
+## Hardware Setup
+1. Stack Cytron RFM LoRa Shield onto Arduino compatible board with antenna installed as shown in picture below. In this case we are using CT-UNO.
+2. Prepare **2** sets for this.
 
-## RadioHead Library Installation
+## Pictures
+<p>**CT-UNO with LoRa Shield on top**</p>![](img/RFM_LORA_SHIELD_with_CT_UNO.png)
+<p>**CT-UNO with LoRa Shield on top**</p>![](img/Full_LoRa_Set.png)
+
+## Library Installation
 1. Download the zip file from [here](https://github.com/CytronTechnologies/RadioHead).
 2. Open Arduino IDE, go to **Sketch > Include Library > Add .ZIP Library**, choose the downloaded zip file and click Open.
 
 
-## Uploading the Sketches
+## Uploading Sketches
 
 1. Download the Arduino sketches as zip files **OR** git clone this repo from [here](https://github.com/CytronTechnologies/RFM-LoRa-Shield-Examples).
 2. Grab one set of RFM LoRa Shield + Arduino that you have setup just now. We call it as **Arduino LoRa Client**.
@@ -37,11 +41,11 @@ This is an example tutorial of point-to-point wireless communication between 2 A
 
 ## Arduino Sketches Overview
 
-> Refer [here](https://github.com/CytronTechnologies/RFM-LoRa-Shield-Examples/wiki/Arduino-Sketches-Overview).
+> Refer [here](Arduino-Sketches-Overview).
 
 
-## Arduino Serial Monitor Screenshots
+## Screenshots
 * <p><b>Arduino LoRa Server</b></p>
-![](https://raw.githubusercontent.com/CytronTechnologies/RFM-LoRa-Shield-Examples/master/img/lorarx.png)
+![](img/lorarx.png)
 * <p><b>Arduino LoRa Client</b></p>
-![](https://raw.githubusercontent.com/CytronTechnologies/RFM-LoRa-Shield-Examples/master/img/loratx.png)
+![](img/loratx.png)
